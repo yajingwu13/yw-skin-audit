@@ -1,0 +1,11 @@
+{
+  "region": "right_hand",
+  "allowed": ["wrist_R","thumb_R","index_R","palm_R","twist_R"],
+  "max_influences": 4, "epsilon": 0.00001, "sum_tolerance": 0.0001,
+  "vertices": [
+    {"id":12,"weights":{"palm_R":1.0}},
+    {"id":13,"weights":{"wrist_R":0.8,"twist_R":0.2}},
+    {"id":14,"weights":{"thumb_R":0.65,"palm_R":0.35}},
+    {"id":15,"weights":{"wrist_R":0.2,"twist_R":0.05,"palm_R":0.48,"index_R":0.27}}
+  ]
+}

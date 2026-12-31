@@ -1,0 +1,28 @@
+{
+  "checked": 2,
+  "flagged": 1,
+  "rows": [
+    {
+      "pair": [
+        7,
+        32
+      ],
+      "delta": {
+        "hips": 0.25,
+        "spine": 0.25
+      },
+      "review": true
+    },
+    {
+      "pair": [
+        8,
+        33
+      ],
+      "delta": {
+        "hips": 0.0,
+        "spine": 0.0
+      },
+      "review": false
+    }
+  ]
+}

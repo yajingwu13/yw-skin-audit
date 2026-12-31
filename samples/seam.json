@@ -1,0 +1,6 @@
+{
+  "allowed":["hips","spine"], "max_influences":2, "max_delta":0.1,
+  "upper":[{"id":7,"weights":{"hips":0.5,"spine":0.5}},{"id":8,"weights":{"hips":0.5,"spine":0.5}}],
+  "lower":[{"id":32,"weights":{"hips":0.75,"spine":0.25}},{"id":33,"weights":{"hips":0.5,"spine":0.5}}],
+  "pairs":[[7,32],[8,33]]
+}
